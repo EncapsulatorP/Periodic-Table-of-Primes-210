@@ -3,7 +3,7 @@
 
 > _Primes via symbolic residue classes modulo 210 (2·3·5·7) guided by the PTP a(n) sequence._
 
-[![CI](https://img.shields.io/github/actions/workflow/status/USER/REPO/ci.yml?branch=main)](https://github.com/USER/REPO/actions)
+[![CI](https://img.shields.io/github/actions/workflow/status/EncapsulatorP/Periodic-Table-of-Primes-210/ci.yml?branch=main)](https://github.com/EncapsulatorP/Periodic-Table-of-Primes-210/actions)
 
 This project turns the PTP idea into a practical prime generator that
 **only scans the 210‑wheel coprime residue classes suggested by a(n)** and tests numbers of the form
@@ -66,7 +66,7 @@ primes = primes_via_ptp(
 
 ## 🧪 CI (GitHub Actions)
 
-A simple CI runs tests on Python 3.10–3.12. After pushing to GitHub, replace the badge `USER/REPO` with your repo path.
+CI runs tests on Python 3.10–3.12 using `.github/workflows/ci.yml`.
 
 ```
 .github/workflows/ci.yml
